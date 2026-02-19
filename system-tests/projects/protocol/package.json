@@ -14,7 +14,7 @@
     "react-dom": "^18.3.1",
     "style-loader": "^4.0.0",
     "typescript": "^5.6.3",
-    "webpack": "^5.96.1"
+    "webpack": "^5.104.1"
   },
   "eslintConfig": {
     "extends": [
