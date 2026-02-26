@@ -11,7 +11,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "style-loader": "^2.0.0",
-    "webpack": "^4.47.0",
+    "webpack": "^5.105.2",
     "webpack-dev-server": "^4.15.2"
   },
   "sideEffects": false,
