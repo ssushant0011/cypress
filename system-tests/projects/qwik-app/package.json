@@ -5,7 +5,7 @@
     "qwik": "qwik"
   },
   "devDependencies": {
-    "@builder.io/qwik": "0.17.5",
+    "@builder.io/qwik": "1.19.1",
     "vite": "^5.4.18"
   },
   "engines": {
